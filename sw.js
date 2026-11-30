@@ -1,6 +1,6 @@
 /* Service worker PharmaFile : interface hors ligne, notifications push, clic sur les notifications */
 var CACHE = 'pharmafile-v4';
-var ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+var ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
